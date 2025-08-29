@@ -1,0 +1,10 @@
+services:
+  db_information:
+    container_name: ms_information
+    image: postgres
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: information

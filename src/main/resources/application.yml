@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: ms-information
+  datasource:
+    url: jdbc:postgresql://localhost:5433/information
+    username: postgres
+    password: postgres
+    hikari:
+      maximum-pool-size: 5
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate.format_sql: true
+      hibernate.generate_statistics: true
+  logging:
+    level:
+      org.hibernate.SQL: DEBUG
+      org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+server:
+  port: 8083
